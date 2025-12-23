@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegio San Miguel</title>
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="icon" type="image/png" href="media/logo.png">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container header-flex">
+
+        <!-- LOGO CIRCULAR -->
+        <div class="logo-box">
+            <div class="logo-circle">
+                <img src="media/logo.png" alt="Logo" class="logo-img">
+            </div>
+            <h1 class="logo">Colegio San Miguel</h1>
+        </div>
+
+        <!-- MENÚ CON DESPLEGABLE -->
+        <nav>
+            <ul class="menu">
+                
+                <li>
+                    <a href="index.html">Nuestro centro</a>
+                    <ul class="submenu">
+                        <li><a href="historia.html">Historia</a></li>
+                        <li><a href="instalaciones.html">Instalaciones</a></li>
+                        <li><a href="horario.html">Horario escolar</a></li>
+                        <li><a href="uniforme.html">Uniformes</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#">Oferta educativa</a>
+                    <ul class="submenu">
+                        <li><a href="etapas.html">Etapas</a></li>
+                        <li><a href="valores.html">Valores</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#">Orientación</a>
+                    <ul class="submenu">
+                        <li><a href="orientacion.html">Orientación</a></li>
+                        <li><a href="departamentos.html">Departamentos</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#">Servicios</a>
+                    <ul class="submenu">
+                        <li><a href="aula-matinal.html">Aula Matinal</a></li>
+                        <li><a href="comedor.html">Comedor</a></li>
+                        <li><a href="extraescolares.html">Extraescolares</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="#">Secretaría</a>
+                    <ul class="submenu">
+                        <li><a href="becas.html">Becas</a></li>
+                        <li><a href="calendario.html">Calendario</a></li>
+                        <li><a href="libros.html">Libros</a></li>
+                        <li><a href="matricula.html">Matrícula</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- BOTÓN AULA VIRTUAL -->
+        <a href="aula-virtual.html" class="btn-aula">Aula Virtual 🔒</a>
+    </div>
+</header>
+
+
+<!-- FRASE -->
+<section class="hero">
+    <div class="hero-texto">
+        <p><i>"La comunicación es la clave para una educación de calidad y una comunidad escolar unida".</i></p>
+    </div>
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section class="seccion sec-fondo">
+    <h2>CONTACTO</h2>
+    <p class="subtitulo">Estamos a tu disposición para resolver cualquier duda o consulta sobre nuestro centro educativo</p>
+    
+    <div class="contacto-grid">
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <div class="contacto-info">
+            <h3>Información de Contacto</h3>
+            
+            <div class="contacto-item">
+                <div class="contacto-icono">📍</div>
+                <div>
+                    <strong>Dirección:</strong><br>
+                    Calle Santa Clara 45, 41002 Sevilla, España
+                </div>
+            </div>
+            
+            <div class="contacto-item">
+                <div class="contacto-icono">📞</div>
+                <div>
+                    <strong>Teléfono:</strong><br>
+                    954 123 987
+                </div>
+            </div>
+            
+            <div class="contacto-item">
+                <div class="contacto-icono">✉️</div>
+                <div>
+                    <strong>Email:</strong><br>
+                    info@colegiosanmiguel.es
+                </div>
+            </div>
+            
+            <div class="contacto-item">
+                <div class="contacto-icono">🕒</div>
+                <div>
+                    <strong>Horario de atención:</strong><br>
+                    Lunes a Viernes: 9:00 - 14:00 h<br>
+                    Secretaría: 9:00 - 13:00 h
+                </div>
+            </div>
+            
+            <div class="contacto-item">
+                <div class="contacto-icono">🌐</div>
+                <div>
+                    <strong>Web y redes:</strong><br>
+                    www.colegiosanmiguel.es
+                </div>
+            </div>
+        </div>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <div class="formulario-contacto">
+            <h3>Formulario de Contacto</h3>
+            <form class="form-contacto">
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="asunto">Asunto *</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Seleccione un asunto</option>
+                        <option value="informacion">Información general</option>
+                        <option value="matricula">Proceso de matrícula</option>
+                        <option value="becas">Becas y ayudas</option>
+                        <option value="secretaria">Secretaría</option>
+                        <option value="orientacion">Orientación educativa</option>
+                        <option value="servicios">Servicios complementarios</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                
+                
+                <button type="submit" class="btn-grande">Enviar Mensaje</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- MAPA Y DEPARTAMENTOS -->
+<section class="seccion">
+    <div class="contacto-grid">
+        <!-- MAPA -->
+        <div class="contacto-mapa">
+            <h3>Ubicación</h3>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.035786018059!2d-5.996296584259265!3d37.39252924104725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126dc7a67b3bf1%3A0xeadfdf086baabef7!2sSevilla!5e0!3m2!1ses!2ses!4v1700000000000"
+                width="100%" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+        
+        <!-- DEPARTAMENTOS -->
+        <div class="departamentos-contacto">
+            <h3>Contacto por Departamentos</h3>
+            
+            <div class="departamento-item">
+                <h4>Secretaría</h4>
+                <p><strong>Email:</strong> secretaria@colegiosanmiguel.es</p>
+                <p><strong>Horario:</strong> 9:00 - 13:00 h</p>
+            </div>
+            
+            <div class="departamento-item">
+                <h4>Dirección</h4>
+                <p><strong>Email:</strong> direccion@colegiosanmiguel.es</p>
+                <p><strong>Teléfono:</strong> 954 123 987 (Ext. 2)</p>
+                <p><strong>Horario:</strong> Con cita previa</p>
+            </div>
+           
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-col">
+            <h3>Colegio San Miguel</h3>
+            <p>Comprometidos con la educación y los valores.</p>
+            <div class="footer-logo-circle">
+                <img src="media/logo.png" alt="logo" class="footer-logo">
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>Calle Santa Clara 45, 41002 Sevilla</p>
+            <p>Tel: 954 123 987</p>
+            <p>Email: info@colegiosanmiguel.es</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Enlaces</h4>
+            <p><a href="index.html">Nuestro centro</a></p>
+            <p><a href="extraescolares.html">Oferta educativa</a></p>
+            <p><a href="instalaciones.html">Servicios</a></p>
+            <p><a href="departamentos.html">Secretaría</a></p>
+            <p><a href="contacto.html">Contacto</a></p>
+        </div>
+    </div>
+
+    <div class="footer-copy">
+        © 2025 Colegio San Miguel — Todos los derechos reservados
+    </div>
+</footer>
+</body>
+</html>
